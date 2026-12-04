@@ -16,7 +16,7 @@ python3 main.py
 
 ## About the front page
 
-Running `main.py` writes `front-page.png` (1024x1024) to the output directory
+Running `main.py` writes `entry.png` (1024x1024) to the output directory
 (`MAKEFUN_OUTPUT_DIR`, default `/output`). It is rendered with a pure-stdlib
 PNG encoder and a hand-drawn bitmap font — no network, no third-party
 packages, no external files — so the output is byte-identical on every run.

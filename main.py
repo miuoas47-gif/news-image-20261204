@@ -293,7 +293,7 @@ def main():
     os.makedirs(output_dir, exist_ok=True)
     canvas = build_page()
     data = encode_png(canvas)
-    path = os.path.join(output_dir, "front-page.png")
+    path = os.path.join(output_dir, "entry.png")
     with open(path, "wb") as f:
         f.write(data)
     os.chmod(path, 0o644)
